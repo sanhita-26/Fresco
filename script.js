@@ -72,3 +72,30 @@ tl2.to("#latte",{
     top: "210%",
     left: "33%",
 }, 'ca')
+gsap.registerPlugin(ScrollTrigger);
+
+// TEXT → from LEFT
+gsap.from(".ambience-text", {
+  x: -100,
+  opacity: 0,
+  duration: 1,
+  ease: "power3.out",
+  scrollTrigger: {
+    trigger: ".ambience",
+    start: "top 70%",
+    toggleActions: "play none none none"
+  }
+});
+
+// IMAGE → from RIGHT
+gsap.from(".ambience-img", {
+  x: 100,
+  opacity: 0,
+  duration: 1,
+  ease: "power3.out",
+  scrollTrigger: {
+    trigger: ".ambience",
+    start: "top 70%",
+    toggleActions: "play none none none"
+  }
+});

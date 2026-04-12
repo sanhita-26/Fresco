@@ -56,9 +56,10 @@ nav i{
 }
 
 .logo{
-    width: 50px;
-    height: 50px;
+    width: 70px;
+    height: 70px;
     display: flex;
+    justify-content: center;
 }
 
 .one{
@@ -71,9 +72,10 @@ nav i{
 }
 
 .one h1{
-    font-size: 25vw;
+    font-size: 23vw;
     font-family: Product Sans B;
     color: #fff;
+    margin-left:20px ;
 }
 
 #latte{
@@ -160,7 +162,7 @@ nav i{
 }
 
 .rght-two p{
-    font-size: 1vw;
+    font-size: 1.5rem;
     color: #fff;
     width: 80%;
 }
@@ -203,17 +205,19 @@ nav i{
     padding: 1vw 2vw;
 }
 
-#mocha{
-    top: -15%;
+#mocha {
     position: absolute;
-    width: 50%;
+    top: 10%;
     left: 50%;
-    transform: translate(-50%, 0%);
-    transition: all cubic-bezier(0.19, 1, 0.22, 1)0.5s;
 
+    width: 270px;
+    height: 270px;
 
+    transform: translate(-50%, 0%) scale(1);
+    object-fit: cover;
+
+    transition: transform 0.5s cubic-bezier(0.19, 1, 0.22, 1);
 }
-
 #capucino{
     top: -15%;
     position: absolute;
@@ -232,3 +236,83 @@ nav i{
     transform: translate(-50%, 0%);
     transition: all cubic-bezier(0.19, 1, 0.22, 1)0.5s;
 }
+.simple-footer {
+  margin-top: 0;   /* REMOVE GAP */
+  background: #3E2723;
+  color: #F5E6D3;
+  text-align: center;
+  padding: 100px 20px 50px;
+}
+
+
+.simple-footer h2 {
+  margin-bottom: 10px;
+}
+
+.simple-footer p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* AMBIENCE SECTION */
+.ambience {
+  padding: 100px 60px;
+  background: #111;
+}
+
+.ambience-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+/* TEXT */
+.ambience-text {
+  width: 45%;
+  color: #fff;
+  font-size: 2rem;
+}
+
+.ambience-text h2 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.ambience-text p {
+  line-height: 1.6;
+  opacity: 0.8;
+}
+
+/* IMAGE */
+.ambience-img {
+  width: 50%;
+}
+
+.ambience-img img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+#bean-small {
+  position: absolute;
+  top: 15%;
+  right: -10%;   /* push slightly outside */
+  width: 8%;
+
+  opacity: 0.6;  /* optional aesthetic */
+  pointer-events: none; /* prevents interaction issues */
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .ambience-container {
+    flex-direction: column;
+  }
+
+  .ambience-text,
+  .ambience-img {
+    width: 100%;
+  }
+}
+
